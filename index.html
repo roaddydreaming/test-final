@@ -152,7 +152,7 @@ function groupDonations(rows) {
 function render(publicRows, latest, sourceLabel) {
   const donors = groupDonations(publicRows);
   const total = donors.reduce((sum, donor)=>sum + donor.amount, 0);
-  $("heroTotal").textContent = "มารอลุ้นกันน้า";
+  $("heroTotal").textContent = "มาลุ้นกั๊นนน";
 
   if (latest && latest.name) {
     $("latestRank").textContent = "ผู้สนับสนุนพุงกะทิ";
